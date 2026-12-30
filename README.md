@@ -1,3 +1,13 @@
+# 文案工坊与内容中台 · 维护入口
+
+**[接手指南与精选改动](./CONTRIBUTING.md)**　[主线源码](https://github.com/ASK-022/video-copy-studio-skill/tree/main)　[发布版本](https://github.com/ASK-022/video-copy-studio-skill/releases)　[旧发布作业](https://github.com/ASK-022/video-copy-studio-skill/tree/archive/release-jobs-20261230)
+
+新任务从 `main` 开始。修复用 `fix/`，功能用 `feat/`，文档用 `docs/`，工具维护用 `chore/`。离线安装的历史源码单独保留在 [`feat/offline-installer-r1`](https://github.com/ASK-022/video-copy-studio-skill/tree/feat/offline-installer-r1/desktop-updater)。
+
+下方保留历版说明。安装前请在发布页按产品核对版本。
+
+---
+
 ## v1.2.1 截图对照与本地 GPU 转写
 
 爆款拆解、视频转脚本增加实际抽样截图，支持放大和定位原片；表头与时间列固定，顶部横向滚动，可切换逐段阅读。已有参考和报告直接复用。
